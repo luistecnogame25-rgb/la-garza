@@ -1,0 +1,19 @@
+{
+  "nombre": "La Garza",
+  "giro": "Loza poblana pintada a mano",
+  "whatsapp": "522482143039",
+  "telefono": "222 555 0147",
+  "direccion": "Barrio de la Luz, Puebla, Pue.",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Barrio+de+la+Luz%2C+Puebla%2C+M%C3%A9xico",
+  "mapaEmbed": "https://www.google.com/maps?q=Barrio+de+la+Luz,+Puebla,+Mexico&output=embed",
+  "zonaHoraria": "America/Mexico_City",
+  "horario": {
+    "lunes": ["10:00", "18:00"],
+    "martes": ["10:00", "18:00"],
+    "miércoles": ["10:00", "18:00"],
+    "jueves": ["10:00", "18:00"],
+    "viernes": ["10:00", "19:00"],
+    "sábado": ["10:00", "15:00"],
+    "domingo": null
+  }
+}

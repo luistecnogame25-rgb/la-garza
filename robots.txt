@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://luistecnogame25-rgb.github.io/la-garza/sitemap.xml

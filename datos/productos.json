@@ -1,0 +1,36 @@
+{
+  "catalogo": [
+    { "id": "tibor-garzas",     "nombre": "Tibor de las garzas",    "uso": "casa", "forma": "tibor",   "diseno": "garzas",   "paleta": "azul",         "precio": 4800, "semanas": 10, "medidas": "46 cm de alto, con tapa", "fondo": "amarillo" },
+    { "id": "plato-flor",       "nombre": "Platón de la flor",      "uso": "mesa", "forma": "plato",   "diseno": "flores",   "paleta": "azulamarillo", "precio": 890,  "semanas": 4,  "medidas": "31 cm de diámetro",       "fondo": "cobalto" },
+    { "id": "taza-plumeada",    "nombre": "Taza plumeada",          "uso": "mesa", "forma": "taza",    "diseno": "plumas",   "paleta": "azul",         "precio": 340,  "semanas": 4,  "medidas": "9 cm de alto, 300 ml",    "fondo": "blanco" },
+    { "id": "tazon-estrella",   "nombre": "Tazón de estrellas",     "uso": "mesa", "forma": "tazon",   "diseno": "estrella", "paleta": "verde",        "precio": 420,  "semanas": 4,  "medidas": "17 cm de diámetro",       "fondo": "blanco" },
+    { "id": "florero-guia",     "nombre": "Florero de guía",        "uso": "casa", "forma": "florero", "diseno": "flores",   "paleta": "policromo",    "precio": 1450, "semanas": 6,  "medidas": "31 cm de alto",           "fondo": "verde" },
+    { "id": "azulejo-estrella", "nombre": "Azulejo de estrella",    "uso": "casa", "forma": "azulejo", "diseno": "estrella", "paleta": "azulamarillo", "precio": 95,   "semanas": 3,  "medidas": "11 × 11 cm, por pieza",   "fondo": "blanco" },
+    { "id": "plato-garza",      "nombre": "Plato de la garza",      "uso": "mesa", "forma": "plato",   "diseno": "garzas",   "paleta": "azulamarillo", "precio": 940,  "semanas": 4,  "medidas": "31 cm de diámetro",       "fondo": "barro" },
+    { "id": "florero-plumeado", "nombre": "Florero plumeado",       "uso": "casa", "forma": "florero", "diseno": "plumas",   "paleta": "azulamarillo", "precio": 1380, "semanas": 6,  "medidas": "31 cm de alto",           "fondo": "cobalto" }
+  ],
+  "personalizar": {
+    "formas": {
+      "tibor":   { "nombre": "Tibor",   "precio": 4800, "semanas": 10, "medidas": "46 cm de alto, con tapa" },
+      "florero": { "nombre": "Florero", "precio": 1400, "semanas": 6,  "medidas": "31 cm de alto" },
+      "plato":   { "nombre": "Platón",  "precio": 890,  "semanas": 4,  "medidas": "31 cm de diámetro" },
+      "tazon":   { "nombre": "Tazón",   "precio": 420,  "semanas": 4,  "medidas": "17 cm de diámetro" },
+      "taza":    { "nombre": "Taza",    "precio": 340,  "semanas": 4,  "medidas": "9 cm de alto, 300 ml" },
+      "azulejo": { "nombre": "Azulejo", "precio": 95,   "semanas": 3,  "medidas": "11 × 11 cm" }
+    },
+    "disenos": {
+      "garzas":   { "nombre": "Garzas" },
+      "flores":   { "nombre": "Flores" },
+      "plumas":   { "nombre": "Plumeado" },
+      "estrella": { "nombre": "Estrella" }
+    },
+    "paletas": {
+      "azul":         { "nombre": "Azul tradicional", "factor": 1 },
+      "azulamarillo": { "nombre": "Azul y amarillo",  "factor": 1.08 },
+      "policromo":    { "nombre": "Policromo",        "factor": 1.15 },
+      "verde":        { "nombre": "Verde y negro",    "factor": 1.08 }
+    },
+    "nombrePintado": 120,
+    "letrasMaximas": 16
+  }
+}

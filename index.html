@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Garza, loza poblana</title>
+<meta name="claude:search" content="Sitio web de muestra de un taller ficticio de loza poblana pintada a mano. Portada con piezas 3D que se giran, catálogo, personalizador que pinta diseños y nombres sobre la pieza, recorrido del barro al horno y pedido por WhatsApp. Fondo azul cobalto con amarillo y azulejos. Tienda de cerámica, configurador 3D, ejemplo de página para negocio local.">
+<meta name="description" content="Tibores, platos, tazas y azulejos pintados a mano en Puebla. Diseña tu pieza en 3D con el nombre de tu familia y pídela por WhatsApp.">
+<meta name="theme-color" content="#1b3796">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:title" content="La Garza, loza poblana pintada a mano">
+<meta property="og:description" content="Diseña tu pieza en 3D con el nombre de tu familia y pídela por WhatsApp.">
+<meta property="og:url" content="https://luistecnogame25-rgb.github.io/la-garza/">
+<meta property="og:image" content="https://luistecnogame25-rgb.github.io/la-garza/img/portada.jpg">
+<link rel="canonical" href="https://luistecnogame25-rgb.github.io/la-garza/">
+<link rel="icon" href="img/garza.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Sansita+Swashed:wght@500..700&display=swap">
+<link rel="stylesheet" href="css/estilos.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeGoodsStore",
+  "name": "La Garza",
+  "description": "Loza poblana pintada a mano",
+  "telephone": "+52 222 555 0147",
+  "priceRange": "$95 – $4,800 MXN",
+  "address": { "@type": "PostalAddress", "streetAddress": "Barrio de la Luz", "addressLocality": "Puebla", "addressRegion": "Puebla", "addressCountry": "MX" },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"], "opens": "10:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "10:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "15:00" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="saltar" href="#piezas">Saltar al catálogo</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="garza" viewBox="-0.56 -1.08 1.06 1.14">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width=".03" d="M-.05-.34Q-.03-.19-.055 0M.015-.33L.105-.215 .01-.15M-.13.01L.04 0"/>
+      <path stroke-width=".07" d="M.08-.57C.2-.68.11-.76.08-.84.05-.93.1-.97.16-.965"/>
+      <path stroke-width=".025" d="M.12-.99C.03-1.03-.03-1.01-.09-.965M.1-.97C.03-.98-.02-.96-.055-.92"/>
+    </g>
+    <path fill="currentColor" d="M.125-.565C.17-.44.06-.315-.09-.32-.22-.325-.31-.345-.5-.23-.4-.42-.25-.53-.11-.595-.01-.64.09-.65.125-.565ZM.17-1L.45-.925.17-.925Z"/>
+  </symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" d="M4 20l1.3-4A8 8 0 1 1 8.3 19zM9 10.5h6.5M9 13.5h4"/></symbol>
+  <symbol id="i-mas" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-menos" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M5 12h14"/></symbol>
+  <symbol id="i-antes" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M14.500 6l-6 6 6 6"/></symbol>
+  <symbol id="i-despues" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9.500 6l6 6-6 6"/></symbol>
+  <symbol id="i-dia" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 6.500h16V20H4zM4 11h16M8.500 4v4M15.500 4v4"/></symbol>
+  <symbol id="i-izq" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M8 6L4 10l4 4M4.500 10H14a6 5 0 0 1 0 10h-2"/></symbol>
+  <symbol id="i-der" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M16 6l4 4-4 4M19.500 10H10a6 5 0 0 0 0 10h2"/></symbol>
+</svg>
+
+<header class="barra">
+  <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#garza"/></svg><span>La Garza</span></a>
+  <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#piezas">Piezas</a>
+    <a href="#disena">Diseña la tuya</a>
+    <a href="#oficio">El oficio</a>
+    <a href="#visita">Visítanos</a>
+  </nav>
+  <p class="estado" id="estado" role="status"></p>
+  <a class="ir-pedido" href="#pedido">Mi pedido <b id="cuenta">0</b></a>
+</header>
+
+<main>
+  <section class="portada" id="inicio">
+    <canvas id="c-portada" role="img" aria-label="Repisa azul con un tibor de garzas, un florero con alcatraces, un plato, un tazón, una taza y un azulejo, iluminados por el sol de una ventana"></canvas>
+    <div class="portada-texto">
+      <h1>Loza pintada a mano, como se hace en Puebla</h1>
+      <p>Tibores, platos, tazas y azulejos torneados y decorados uno por uno. Elige una pieza del taller o diseña la tuya con el nombre de tu familia.</p>
+      <div class="acciones">
+        <a class="boton amarillo" href="#disena">Diseñar mi pieza</a>
+        <a class="boton linea" href="#piezas">Ver el catálogo</a>
+      </div>
+      <p class="pista">Arrastra cualquier pieza para girarla.</p>
+    </div>
+  </section>
+
+  <section class="piezas" id="piezas">
+    <div class="caja encabezado">
+      <h2>Piezas del taller</h2>
+      <div class="filtros" id="filtros" role="group" aria-label="Filtrar piezas">
+        <button aria-pressed="true" data-uso="">Todas</button>
+        <button aria-pressed="false" data-uso="mesa">Para la mesa</button>
+        <button aria-pressed="false" data-uso="casa">Para la casa</button>
+      </div>
+    </div>
+    <ul class="muro" id="muro"></ul>
+  </section>
+
+  <section class="disena" id="disena">
+    <div class="caja dos">
+      <div class="mesa">
+        <canvas id="c-disena" role="img" tabindex="0" aria-label="Vista 3D de tu pieza. Usa las flechas izquierda y derecha para girarla"></canvas>
+        <div class="mandos">
+          <button id="g-izq" aria-label="Girar a la izquierda"><svg aria-hidden="true"><use href="#i-izq"/></svg></button>
+          <label for="zoom">Acercar</label>
+          <input type="range" id="zoom" min="1" max="2.4" step="0.05" value="1">
+          <button id="g-der" aria-label="Girar a la derecha"><svg aria-hidden="true"><use href="#i-der"/></svg></button>
+        </div>
+      </div>
+      <form class="opciones" id="opciones" autocomplete="off">
+        <h2>Diseña la tuya</h2>
+        <fieldset><legend>Pieza</legend><div class="fichas" id="o-forma"></div></fieldset>
+        <fieldset><legend>Diseño</legend><div class="muestras" id="o-diseno"></div></fieldset>
+        <fieldset><legend>Colores</legend><div class="fichas" id="o-paleta"></div></fieldset>
+        <div class="campo">
+          <label for="o-nombre">Nombre o frase corta (opcional)</label>
+          <input id="o-nombre" type="text" placeholder="Familia Robles">
+          <small id="o-quedan"></small>
+        </div>
+        <div class="precio">
+          <p><strong id="o-precio"></strong><span id="o-datos"></span></p>
+          <button class="boton azul" type="submit">Agregar al pedido</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="oficio" id="oficio">
+    <div class="caja">
+      <div class="recorrido">
+        <h2>Del bulto de barro a tu mesa</h2>
+        <div class="fijo"><canvas id="c-oficio" role="img" aria-label="Un florero que pasa de bulto de barro a pieza terminada conforme avanzas en la página"></canvas></div>
+        <ol id="pasos">
+          <li><h3>El barro</h3><p>Se mezclan dos barros de la región, uno negro y uno blanco. Se limpian, se dejan reposar y se pisan para sacarles el aire.</p></li>
+          <li><h3>El torno</h3><p>Con las manos mojadas, el alfarero levanta un cilindro y desde adentro le abre la panza. Por eso no hay dos iguales.</p></li>
+          <li><h3>La primera quema</h3><p>Ya seca, la pieza entra al horno a unos 850 °C. Sale dura y anaranjada. A ese estado se le llama jahuete.</p></li>
+          <li><h3>El esmalte</h3><p>Se sumerge en un baño mineral blanco. El pie se deja sin cubrir, y ahí se alcanza a ver el barro de cada pieza.</p></li>
+          <li><h3>La pintura</h3><p>Se dibuja a pulso con óxidos: cobalto para el azul, antimonio para el amarillo y cobre para el verde. Crudos se ven apagados.</p></li>
+          <li><h3>La segunda quema</h3><p>Cerca de los 1,050 °C el esmalte se vuelve vidrio y los colores despiertan. Una pieza tarda semanas, no días.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="pedido" id="pedido">
+    <div class="caja">
+      <h2>Tu pedido</h2>
+      <div class="dos">
+        <div>
+          <ul class="lineas" id="lineas"></ul>
+          <p class="total" id="total"></p>
+        </div>
+        <form id="forma" novalidate>
+          <div class="campo"><label for="f-nombre">Tu nombre</label><input id="f-nombre" type="text" autocomplete="name" aria-describedby="e-nombre"><small class="error" id="e-nombre"></small></div>
+          <fieldset><legend>Entrega</legend>
+            <div class="fichas">
+              <label><input type="radio" name="entrega" value="taller" checked><span>Recojo en el taller</span></label>
+              <label><input type="radio" name="entrega" value="envio"><span>Envío</span></label>
+            </div>
+          </fieldset>
+          <div class="campo" id="campo-ciudad" hidden><label for="f-ciudad">Ciudad y estado</label><input id="f-ciudad" type="text" aria-describedby="e-ciudad"><small class="error" id="e-ciudad"></small></div>
+          <div class="campo">
+            <label for="f-fecha" id="l-fecha">¿Qué día pasas por tu pedido?</label>
+            <div class="fecha">
+              <button id="f-fecha" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="cal" aria-labelledby="l-fecha v-fecha" aria-describedby="a-fecha e-fecha"><span id="v-fecha">Elige el día</span><svg aria-hidden="true"><use href="#i-dia"/></svg></button>
+              <div class="cal" id="cal" role="dialog" aria-labelledby="l-fecha" hidden></div>
+            </div>
+            <small id="a-fecha"></small><small class="error" id="e-fecha"></small>
+          </div>
+          <div class="campo"><label for="f-notas">Notas (opcional)</label><textarea id="f-notas" rows="3" placeholder="Es para una boda, van envueltas por separado…"></textarea></div>
+          <button class="boton azul" type="submit">Revisar mi mensaje</button>
+          <p class="error" id="e-pedido" role="alert"></p>
+        </form>
+      </div>
+      <div class="mensaje" id="mensaje" hidden tabindex="-1">
+        <h3>Así le llegará al taller</h3>
+        <pre id="texto"></pre>
+        <div class="acciones">
+          <a class="boton verde" id="abrir" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg>Abrir en WhatsApp</a>
+          <button class="boton linea" id="copiar" type="button">Copiar mensaje</button>
+        </div>
+        <p class="pista">El pedido queda hecho cuando envías el mensaje y el taller te confirma.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="visita" id="visita">
+    <div class="caja">
+      <h2>Ven a ver cómo se pinta</h2>
+      <ul class="semana" id="semana"></ul>
+      <div class="dos">
+        <div class="donde">
+          <p class="direccion" id="direccion"></p>
+          <p>Llama al <a id="tel"></a> si vienes en grupo y te apartamos una mesa para pintar.</p>
+          <a class="boton amarillo" id="mapa" target="_blank" rel="noopener">Abrir en Google Maps</a>
+          <div id="mapa-embed"></div>
+        </div>
+        <div class="dudas">
+          <details open><summary>¿Cuánto tarda una pieza?</summary><p>De 3 a 10 semanas según el tamaño. Cada pieza pasa dos veces por el horno y el secado no se puede apurar.</p></details>
+          <details><summary>¿Cómo la cuido?</summary><p>Lávala a mano con esponja suave y evita los cambios bruscos de temperatura. Las grietas finas del esmalte son parte de la técnica.</p></details>
+          <details><summary>¿Envían fuera de Puebla?</summary><p>Sí, a todo México. El costo se cotiza por WhatsApp según el peso y la ciudad.</p></details>
+          <details><summary>¿Es Talavera certificada?</summary><p>No. «Talavera» es una denominación de origen y solo la pueden usar los talleres certificados. La nuestra es loza pintada a mano en esa tradición.</p></details>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="cenefa" aria-hidden="true"></div>
+  <div class="caja pie">
+    <a class="marca" href="#inicio"><svg aria-hidden="true"><use href="#garza"/></svg><span>La Garza</span></a>
+    <p>Loza poblana pintada a mano<br>Barrio de la Luz, Puebla</p>
+    <p><a href="https://www.instagram.com/">Instagram</a><br><a href="https://www.facebook.com/">Facebook</a></p>
+    <p class="nota">Sitio de muestra. El taller, los precios, el teléfono y los horarios son ficticios. El WhatsApp abre un chat con quien hizo esta página.</p>
+  </div>
+</footer>
+
+<a class="flotante" id="flotante" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-chat"/></svg><span>WhatsApp</span></a>
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+<script src="js/pincel.js"></script>
+<script src="js/piezas.js"></script>
+<script src="js/escenas.js"></script>
+<script src="js/calendario.js"></script>
+<script src="js/tienda.js"></script>
+</body>
+</html>
